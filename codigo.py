@@ -1,4 +1,4 @@
-MAX_TENTATIVAS = 3
+MAX_TENTATIVAS = 10
 
 def validar_login(usuario: str, tentativas: int) -> str:
     if tentativas > MAX_TENTATIVAS:
